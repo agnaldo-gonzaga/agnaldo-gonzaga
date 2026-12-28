@@ -19,7 +19,7 @@ Transformando telemetria industrial e dados operacionais do agronegócio em pipe
 
 Atuo como **Analista de Controle Agrícola (COA)**, lidando diariamente com telemetria em tempo real e otimização de operações de **Corte, Transbordo e Transporte (CTT)** de cana-de-açúcar. 
 
-Graduando em **Segurança da Informação** e focado em **Ciência de Dados & Analytics Engineering**, construo soluções de ponta a ponta — da ingestão de APIs e limpeza de dados à entrega de dashboards executivos e aplicações web.
+Graduando em **Ciência de Dados & Analytics Engineering** , construo soluções de ponta a ponta — da ingestão de APIs e limpeza de dados à entrega de dashboards executivos.
 
 - **Engenharia & Automação:** Pipelines ETL em Python, integração com APIs de telemetria (Volvo Connect rFMS, Solinftec) e automação via GitHub Actions.
 - **Data Analytics & BI:** Modelagem de dados em SQL/PostgreSQL, KPIs operacionais e dashboards estratégicos em Power BI (DAX) e Excel.
