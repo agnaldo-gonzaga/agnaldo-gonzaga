@@ -67,14 +67,13 @@ Graduando em **Segurança da Informação** e focado em **Ciência de Dados & An
 ## Métricas & Atividade
 
 <div align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=agnaldo-gonzaga&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117"/>
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=agnaldo-gonzaga&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=agnaldo-gonzaga&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak"/>
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=agnaldo-gonzaga&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=agnaldo-gonzaga&theme=tokyo-night&hide_border=true&area=true&bg_color=0D1117" width="100%" alt="Gráfico de Atividade"/>
 </div>
 
 <br/>
