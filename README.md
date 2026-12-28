@@ -67,8 +67,8 @@ Graduando em **Segurança da Informação** e focado em **Ciência de Dados & An
 ## Métricas & Atividade
 
 <div align="center">
-  <img height="170em" src="https://github-readme-stats-sigma-five.vercel.app/api?username=agnaldo-gonzaga&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117"/>
-  <img height="170em" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=agnaldo-gonzaga&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117"/>
+  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=agnaldo-gonzaga&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117"/>
+  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=agnaldo-gonzaga&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117"/>
 </div>
 
 <br/>
